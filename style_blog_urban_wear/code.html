@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>URBAN WEAR | Journal</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Metropolis:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;  
+            overflow: hidden;
+        }
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+        @media (max-width: 768px) {
+            .blog-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        .custom-checkbox {
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 1px solid #000;
+            position: relative;
+            cursor: pointer;
+            border-radius: 0;
+        }
+        .custom-checkbox:checked::after {
+            content: 'X';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-family: 'metropolis';
+            font-weight: 700;
+            font-size: 14px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-surface": "#2f3131",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "surface-dim": "#dadada",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "outline-variant": "#cfc4c5",
+                        "tertiary": "#000000",
+                        "secondary-fixed": "#e4e2e2",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1a1c1c",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "secondary": "#5e5e5e",
+                        "background": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "on-secondary-container": "#626263",
+                        "surface-container": "#eeeeee",
+                        "on-primary-container": "#848484",
+                        "inverse-primary": "#c6c6c6",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-tertiary-container": "#838484",
+                        "primary-fixed": "#e2e2e2",
+                        "on-surface-variant": "#4c4546",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface": "#f9f9f9",
+                        "on-error": "#ffffff",
+                        "outline": "#7e7576",
+                        "on-surface": "#1a1c1c",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#e1dfdf",
+                        "inverse-on-surface": "#f0f1f1",
+                        "primary": "#000000",
+                        "error-container": "#ffdad6",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "tertiary-fixed": "#e2e2e2",
+                        "error": "#ba1a1a",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-container": "#1a1c1c",
+                        "on-secondary-fixed-variant": "#464747",
+                        "surface-container-low": "#f3f3f4",
+                        "primary-container": "#1b1b1b",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-variant": "#e2e2e2"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "stack-lg": "80px",
+                        "margin-mobile": "20px",
+                        "unit": "8px",
+                        "stack-md": "32px",
+                        "container-max": "1440px",
+                        "stack-sm": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["metropolis"],
+                        "label-caps": ["metropolis"],
+                        "body-lg": ["inter"],
+                        "display-lg": ["metropolis"],
+                        "button": ["metropolis"],
+                        "body-md": ["inter"],
+                        "headline-md": ["metropolis"],
+                        "headline-lg": ["metropolis"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 w-full z-50 bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline sticky top-0">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary cursor-pointer hover:opacity-70 transition-opacity">search</span>
+</div>
+<a class="font-headline-md text-headline-md-mobile font-bold tracking-tighter text-primary dark:text-inverse-primary" href="#">URBAN WEAR</a>
+<div class="flex items-center gap-4">
+<nav class="hidden md:flex gap-8">
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">HOME</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">SHOP</a>
+<a class="font-label-caps text-label-caps text-primary border-b-2 border-primary" href="#">BLOG</a>
+<a class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors" href="#">PROFILE</a>
+</nav>
+<span class="material-symbols-outlined text-primary dark:text-inverse-primary cursor-pointer hover:opacity-70 transition-opacity">shopping_bag</span>
+</div>
+</header>
+<main class="max-w-[1440px] mx-auto pt-stack-md md:pt-stack-lg pb-stack-lg px-margin-mobile md:px-margin-desktop">
+<!-- Checklist / Requirements Progress -->
+<section class="mb-stack-lg border border-primary p-stack-sm md:p-stack-md bg-white">
+<h2 class="font-label-caps text-label-caps mb-stack-sm">PROJECT STATUS</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<div class="flex items-center gap-3">
+<input checked="" class="custom-checkbox" id="check-live" type="checkbox"/>
+<label class="font-body-md text-body-md" for="check-live">Website is live</label>
+</div>
+<div class="flex items-center gap-3">
+<input checked="" class="custom-checkbox" id="check-home" type="checkbox"/>
+<label class="font-body-md text-body-md" for="check-home">Home page created</label>
+</div>
+<div class="flex items-center gap-3">
+<input checked="" class="custom-checkbox" id="check-blog" type="checkbox"/>
+<label class="font-body-md text-body-md" for="check-blog">10 Blog posts published</label>
+</div>
+<div class="flex items-center gap-3">
+<input checked="" class="custom-checkbox" id="check-brand" type="checkbox"/>
+<label class="font-body-md text-body-md" for="check-brand">Consistent branding</label>
+</div>
+</div>
+</section>
+<!-- Editorial Hero -->
+<section class="relative h-[530px] md:h-[707px] overflow-hidden mb-stack-lg">
+<img class="w-full h-full object-cover grayscale brightness-50" data-alt="A high-fashion editorial shot of a model walking through a concrete urban landscape with sharp shadows. The lighting is dramatic and directional, creating high contrast between deep blacks and bright highlights. The model wears oversized, structured minimalist clothing in monochrome tones. The mood is sophisticated, architectural, and avant-garde, perfectly capturing the Urban Wear brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOoj_OsahSyOAOL2ZwBpHjSzTY-Owbns9Q6Rx772zk2IV5XNiQwVQyhLW7qWg1PRYvV4FRjVzB_agS4La2Axe7sDrBANH_OG1tiFuGglSTSqSbvA3hkeU0Ek8QR-G_DOslwn2D4uhLBewB307WEQTwE1aRx0E_Zv9AlVBAB4yIA3pVROhKNE8V2edz6ykZBhFGUbORcuSDKu_LUJIv6Ajbqv_nPCS-6KkziYdmB0sJ9lYhA9037q2tW1SmKYnTJhGluw1ak-jtHRk"/>
+<div class="absolute inset-0 flex flex-col justify-center items-center text-center px-4">
+<span class="font-label-caps text-label-caps text-white mb-4 tracking-[0.4em]">EDITORIAL JOURNAL</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-white max-w-4xl">URBANISM &amp; STYLE: THE 2024 MANIFESTO</h1>
+<button class="mt-8 bg-white text-black font-button px-12 py-4 hover:bg-black hover:text-white transition-all duration-300 uppercase">Explore the Feed</button>
+</div>
+</section>
+<!-- Blog Feed Filter -->
+<div class="flex flex-wrap gap-stack-sm mb-stack-md border-b border-outline-variant pb-stack-sm">
+<button class="font-label-caps text-label-caps border-b-2 border-primary pb-2">ALL POSTS</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-2">TRENDS</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-2">STREETWEAR</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-2">MINIMALISM</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-2">CULTURE</button>
+</div>
+<!-- Bento Grid Blog Feed -->
+<div class="blog-grid">
+<!-- Article 1: Large Featured -->
+<article class="col-span-12 md:col-span-8 group cursor-pointer">
+<div class="overflow-hidden aspect-[16/9] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist still life of high-quality essential streetwear items laid out on a polished grey concrete surface. The lighting is soft but crisp, emphasizing the texture of heavy cotton and technical fabrics. The composition is balanced and architectural, reflecting a curated wardrobe of a modern urban dweller. The color palette is strictly neutral with shades of charcoal, slate, and bone white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSZh-EkFv3_0mWZq3qRRHfS08fEgVAg0Re2EBltbKw68yVifuEX4KufmB1yyL91RPeiXG9LCW46DU_AbfwwGNVRhSLnVaj9piena8rMY-lmDffuff_hb4SkDSexWvSaFFhCiRW09Fwq3Q2l0d-ehGrWIoCKmfh5FOlLMgeBcMZgt0MN0Va5ZVEGBm6mvv8EcH5JkYO4lDh4jQ2AvFW8_TwmVGhVb6OSpa1VCX60tZoZPfnFLAmm8AIUS2S3kcwoj8wwayVAFLtWo0"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<span class="font-label-caps text-label-caps text-secondary">MINIMALISM — OCT 12, 2024</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4 group-hover:underline decoration-1 underline-offset-4">The Architecture of the Perfect Hoodie</h3>
+<p class="font-body-lg text-body-lg text-secondary line-clamp-2 max-w-2xl mb-6">Investigating why structural integrity and fabric weight are the most critical components of modern urban staples.</p>
+<a class="font-label-caps text-label-caps border-b border-primary pb-1 group-hover:bg-primary group-hover:text-white transition-all" href="#">READ MORE</a>
+</article>
+<!-- Article 2 -->
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[3/4] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700" data-alt="A fashion-forward model standing against a brutalist architectural backdrop of stark concrete pillars and dramatic shadows. The lighting creates a graphic interplay of light and dark, echoing the high-contrast aesthetic of Urban Wear. The model is dressed in avant-garde black attire with sharp silhouettes. The atmosphere is quiet, intense, and profoundly modern." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwniirt6bDgptPN7s-3jU8nx0R1yoyVOLGloLwoDL8LrbnSPCRPqTIC8LRQZ36o7EZ7_SQESea7n-dZqSRt5POFFijrCEmieikmGJBXR5EEGaq4qNnTPVqla7LESnZqpOUnwQMp2sZKCTFXBr4KbwHoxbaWsUXlLMwpYp-qA_nr_JKSjpx_5eNa0vKXchoOkDOLw02Uc0M5ziyxmgxkLDV5DTRVL3gZK1ranBLVzfMe8oIO4tHd1c4sMaz0GwlN5vl-Z8fhnVD254"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">TRENDS — OCT 10, 2024</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4 group-hover:underline">Monochrome in Motion</h3>
+<a class="font-label-caps text-label-caps border-b border-primary pb-1 group-hover:bg-primary group-hover:text-white transition-all" href="#">READ MORE</a>
+</article>
+<!-- Article 3 -->
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[1/1] mb-4">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700" data-alt="A detailed close-up shot of a high-tech sneaker design, focusing on the intricate textures of the upper materials and the architectural shape of the sole. The lighting is cool-toned and clinical, highlighting every detail of the construction. The background is a clean, neutral grey. The mood is focused on innovation, craftsmanship, and the intersection of sport and high-fashion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQVDaV-lOXF1nEdGpTvhrEedadwfZ_3ozUPQU62gliW58GMNRSGHzwnvm92GqyPQqPHlaOPwtm9lt7_SPY6UUtu0QK32hPmAnd9TNmX7QGH_pvNsTI-uz6iNYiSsQ7HhvSS0pfRYCqLbb56DQSkWEJ0tl8ZtKhOjdvuqazPcKfj2SP5hEj83KuuO9R1vZvz4KBSvloPM0k6-p4jQDAsb0pJJNVTMteQFYYJmWkMAWvn5fWTD7CzaIyjJd4TYAVyL6otl20qiSwghw"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">FOOTWEAR — OCT 08, 2024</span>
+<h3 class="font-headline-md text-headline-md mt-2 mb-4 group-hover:underline">Sole searching: Technicality</h3>
+<a class="font-label-caps text-label-caps border-b border-primary pb-1 group-hover:bg-primary group-hover:text-white transition-all" href="#">READ MORE</a>
+</article>
+<!-- Article 4: Horizontal -->
+<article class="col-span-12 md:col-span-8 group cursor-pointer flex flex-col md:flex-row gap-6">
+<div class="overflow-hidden w-full md:w-1/2 aspect-[4/3]">
+<img class="w-full h-full object-cover grayscale group-hover:scale-105 transition-transform duration-700" data-alt="An atmospheric photograph of a bustling metropolitan intersection at dusk, seen from a high-angle perspective. The long-exposure photography creates sleek light trails from moving vehicles, contrasting with the dark, heavy silhouettes of skyscraper buildings. The overall tone is moody and energetic, capturing the essence of the city that never sleeps. The lighting is a mix of cool blues and warm amber streetlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVeEciGea1lSFiAmzFY_oFJWAd9Pj-z6WdNzk8Q-vep6uGHggYjvwaXE1k8ixhnYpve8hSVzYkCYc8CURyYdZnZhBLzZDbNFMUsm2VdXaqievU6n6NirBomtRlHxE5ltPf8dgcJSRXx83F4HlkOuQ6qXus7MAeQJii5G_TKaWL90SI_AUL4WZMfga8eJVcegMrWRrNeGz1KHYEwP7YLibLs74CDyyEMMu1WJSVpNd7ouDtKJJXTIFuKez7IEomAnUGxKEoZLSD9es"/>
+</div>
+<div class="w-full md:w-1/2 flex flex-col justify-center">
+<span class="font-label-caps text-label-caps text-secondary">CULTURE — OCT 05, 2024</span>
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-md mt-2 mb-4 group-hover:underline">Tokyo: The Concrete Canvas</h3>
+<p class="font-body-md text-body-md text-secondary line-clamp-3 mb-6">Why the Shibuya crossing remains the ultimate runway for global streetwear innovation and experimentation.</p>
+<a class="font-label-caps text-label-caps border-b border-primary self-start pb-1 group-hover:bg-primary group-hover:text-white transition-all" href="#">READ MORE</a>
+</div>
+</article>
+<!-- Remaining 6 articles in a consistent grid -->
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[4/5] mb-4">
+<img class="w-full h-full object-cover grayscale" data-alt="A portrait of a designer in their minimalist studio workspace. The room is filled with rolls of fabric, charcoal sketches, and clean white walls. Natural light streams through a large window, creating soft shadows across the wooden drafting table. The atmosphere is one of focused creativity, craftsmanship, and industrial elegance. The designer is dressed in simple, high-quality black garments." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbadL6Q23IufJgvr6CftGo2xE1wqoqMzvV7plEud9QpHL2TXZu4kmipacz_pfXpnjRRi_T46JiKkI1bHxigCY1TsnjEgLDznMCKn-2D6TnicR7QSjWSVTECjDjO9ouYb464hheVo7WxJine0_dTElmVFeQ_yG-Zu_AYkq87Yi4tstTO-IET3u9HFfbTqfgx-hLaLGDDx1um88iMbX5gORQjp1l274pGd9fPo-qAvenP_xqMiwRyhJ3tF9uvtNLCi4mNp1wXUHoogI"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">CRAFTSMANSHIP — OCT 03, 2024</span>
+<h4 class="font-headline-md text-headline-md mt-2 group-hover:underline">Inside the Atelier</h4>
+</article>
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[4/5] mb-4">
+<img class="w-full h-full object-cover grayscale" data-alt="A stylish street portrait of a woman in a long black trench coat walking past a modern glass building. Her reflection is visible in the architecture, creating a layered and sophisticated visual. The lighting is high-key and bright, evoking an expensive, editorial feeling. The mood is confident and elegant, showcasing how urban wear translates into professional settings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqwad5Byl_EyHh5f_1Zks8EtNam9jgVAd7G1_r3JsjheNvLxcayzH-kSO6-sZCMusAKvyqJKCuwl840PGAEWrissya4Zd_C-6Til01XdVkvXcSU_ctfOfFlLkc1kk-WDguSO18JnVbEr9jC_Gby_S6PSAYmVavqUKqOUS9aSZ8bhTM6BXVE6yWuyB7WzD5uFf768z8v81lo8j0Q-adgudC10oMHS8hcArl8poxdYLXqYNeZM6xnSQx0pO2mkkDZuRfIA1yOE3_uho"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">STYLE — OCT 01, 2024</span>
+<h4 class="font-headline-md text-headline-md mt-2 group-hover:underline">The Outerwear Guide</h4>
+</article>
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[4/5] mb-4">
+<img class="w-full h-full object-cover grayscale" data-alt="A macro photograph of premium jersey cotton fabric, focusing on the tight knit and the subtle sheen of the material. The lighting is raking across the surface to emphasize the texture and quality. The background is out of focus, keeping all attention on the textile itself. The mood is tactile and quality-focused, emphasizing the brand's commitment to superior materials." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCDqBfmOHuOooqrHSMp5O84tgglab2Y2futwv2XAztw6R8g0MQWdLiZk5QK0mu-WE36_61tEOkwBOoKrqaxn1VYVmdT-72qWKWstQsXPtHwfW1OlNj_73NwKIRtW2zjdxgt_51MR8IlEaIJX8fpNWGzRXKvVjSXcKCBGJTCjqfm-jMssGHXD615kJdOmZdAGc5jmnqstoScJW9T_vAFljIfThSLzPg3yqAS49LLV-aC3X_l5u2oHRkT9fu8ehKEGcAw9mofqlpNHqU"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">MATERIALS — SEP 28, 2024</span>
+<h4 class="font-headline-md text-headline-md mt-2 group-hover:underline">Cotton: The Heavyweight</h4>
+</article>
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[4/5] mb-4">
+<img class="w-full h-full object-cover grayscale" data-alt="A cinematic night shot of a lone person standing on a rooftop overlooking a sea of city lights. The person is silhouetted against the glowing urban horizon. The atmosphere is melancholic yet beautiful, emphasizing the relationship between the individual and the vast urban landscape. The color palette is dominated by deep blacks and bright white city lights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOfvyDU6qxy4a16TOwRf343XKHHV2Gpr1SHXtL0egcPhC_Z7sYy6HSmTDECNKz-dwXkzOcjUgb7r4gLyXExUQnnyq5Siy0RtGGfhPmVAJV3eC9wJPFIdSZFc4FZknzmRvWL0Y91wQJKJULz7zT_OPgY4PDrMIcyaAMuKBfCpOMrE4yE1ZzarWb2SWRtCdmfDUSdGOTpTKZmh_ks-E94OYF-yNSprbpTASnvTx0jbAQaHGIj4O89LyxkGu-KCZcFfd-8J2Zzv9MrQs"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">ESSAYS — SEP 25, 2024</span>
+<h4 class="font-headline-md text-headline-md mt-2 group-hover:underline">Loneliness of the City</h4>
+</article>
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[4/5] mb-4">
+<img class="w-full h-full object-cover grayscale" data-alt="A wide-angle shot of a minimalist concept store interior. The shop is designed with raw concrete walls, stainless steel clothing racks, and sparse, museum-like lighting. Only a few garments are displayed, emphasizing their exclusivity. The space feels more like an art gallery than a retail store, reflecting a high-end, curated brand philosophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSPaTSmfGvVhNolEo5HbObByS_rftyS9a1m4Wsef0AmygcRE-QzVQ8cLa6jqvrA2O-BvDDELxAT7HizeMWoxMyVO6y0zezE7x3h33mvlw3Uhv1bNoSHY6lHunNE4ipS6dSNxCqaXACafKZWgRUqWFqlBuwsYnZCSxd6Fx185-rvvZNKT7JwrjUJKwavtFXksA32AHygLwbhXdV4uvsTy5iFUQJi8HMCcJ6cvNOBjasrfI4GMV_bTVF1rsnPp1CACiD4v6tKNzK5SA"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">RETAIL — SEP 22, 2024</span>
+<h4 class="font-headline-md text-headline-md mt-2 group-hover:underline">Concept: The Void</h4>
+</article>
+<article class="col-span-12 md:col-span-4 group cursor-pointer">
+<div class="overflow-hidden aspect-[4/5] mb-4">
+<img class="w-full h-full object-cover grayscale" data-alt="An abstract artistic composition featuring blurred city lights and motion, suggesting the fast pace of urban life. The lighting is vibrant but moody, with streaks of white and grey across a dark background. The image is highly textured and evocative, more about mood and energy than specific details. It captures the frantic, exciting pulse of the modern metropolis." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDj9kRPMHQqR3sr7xfrSZE4jC_wHeUw3c22UgXc0H_z6wER4zfGpHtzWygEuWtWpsbLn5kgKDb5BMunDR8B48HG3e4GS-DSxSRdxI_8EtZdIG5_axDZ8iEz6iFvO8OPeBqPm20fUkB7Uc_vrF0aSHbqaoBEAAdALr5MreucSloGxuJymHrgzjcQAmLkMl6aY8BuOIbdtXxtCquF4ReborKuJy8AveqUHsxdqmHF96MuaMLv4aGqcBMy2y5cZU4kwdYQMBdXCsxKBc"/>
+</div>
+<span class="font-label-caps text-label-caps text-secondary">TRENDS — SEP 20, 2024</span>
+<h4 class="font-headline-md text-headline-md mt-2 group-hover:underline">Speed of Style</h4>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-stack-lg flex justify-center items-center gap-8 border-t border-outline-variant pt-8">
+<button class="font-label-caps text-label-caps opacity-30 cursor-not-allowed">PREV</button>
+<div class="flex gap-4">
+<button class="font-label-caps text-label-caps text-primary border-b-2 border-primary">01</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors">02</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors">03</button>
+</div>
+<button class="font-label-caps text-label-caps text-primary hover:opacity-70 transition-opacity">NEXT</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-white pt-stack-lg pb-stack-md px-margin-mobile md:px-margin-desktop">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start gap-12 mb-stack-lg">
+<div class="w-full md:w-1/3">
+<h2 class="font-headline-lg text-headline-lg mb-6 tracking-tighter">URBAN WEAR</h2>
+<p class="font-body-md text-body-md text-secondary-fixed-dim max-w-sm">Curating the future of urban lifestyle through minimalist design, architectural silhouettes, and high-contrast aesthetics.</p>
+</div>
+<div class="flex flex-wrap gap-12 md:gap-24">
+<div>
+<h3 class="font-label-caps text-label-caps mb-6 text-secondary-fixed">NAVIGATE</h3>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Collection</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Journal</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Archives</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Atelier</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps mb-6 text-secondary-fixed">FOLLOW</h3>
+<ul class="space-y-4 font-body-md text-body-md">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Instagram</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Twitter / X</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">TikTok</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center pt-stack-sm border-t border-secondary-container/20">
+<p class="font-label-caps text-[10px] text-secondary-fixed-dim">© 2024 URBAN WEAR. ALL RIGHTS RESERVED.</p>
+<div class="flex gap-6 mt-4 md:mt-0 font-label-caps text-[10px]">
+<a class="text-secondary-fixed-dim hover:text-white" href="#">PRIVACY POLICY</a>
+<a class="text-secondary-fixed-dim hover:text-white" href="#">TERMS OF SERVICE</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-surface dark:bg-inverse-surface px-4 pb-safe h-16 border-t border-outline-variant">
+<a class="flex flex-col items-center justify-center text-secondary pt-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-caps text-[10px] mt-1">HOME</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary pt-2" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-caps text-[10px] mt-1">SHOP</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold border-t-2 border-primary pt-2" href="#">
+<span class="material-symbols-outlined">article</span>
+<span class="font-label-caps text-[10px] mt-1">BLOG</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary pt-2" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px] mt-1">PROFILE</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction: Hover scaling and opacity
+        document.querySelectorAll('article').forEach(article => {
+            article.addEventListener('mouseenter', () => {
+                article.style.transform = 'translateY(-4px)';
+                article.style.transition = 'transform 0.3s ease';
+            });
+            article.addEventListener('mouseleave', () => {
+                article.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Search interaction
+        const searchBtn = document.querySelector('.material-symbols-outlined');
+        searchBtn.addEventListener('click', () => {
+            console.log('Search activation - UX pattern for urban minimalist: slide-out overlay');
+        });
+    </script>
+</body></html>

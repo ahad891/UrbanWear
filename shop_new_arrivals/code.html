@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>URBAN WEAR | Shop All</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Metropolis:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config Verbatim -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "surface-dim": "#dadada",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "outline-variant": "#cfc4c5",
+                    "tertiary": "#000000",
+                    "secondary-fixed": "#e4e2e2",
+                    "on-primary": "#ffffff",
+                    "on-background": "#1a1c1c",
+                    "on-secondary": "#ffffff",
+                    "surface-tint": "#5e5e5e",
+                    "secondary": "#5e5e5e",
+                    "background": "#f9f9f9",
+                    "surface-bright": "#f9f9f9",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-secondary-container": "#626263",
+                    "surface-container": "#eeeeee",
+                    "on-primary-container": "#848484",
+                    "inverse-primary": "#c6c6c6",
+                    "on-primary-fixed": "#1b1b1b",
+                    "on-tertiary-container": "#838484",
+                    "primary-fixed": "#e2e2e2",
+                    "on-surface-variant": "#4c4546",
+                    "on-primary-fixed-variant": "#474747",
+                    "surface": "#f9f9f9",
+                    "on-error": "#ffffff",
+                    "outline": "#7e7576",
+                    "on-surface": "#1a1c1c",
+                    "on-error-container": "#93000a",
+                    "secondary-container": "#e1dfdf",
+                    "inverse-on-surface": "#f0f1f1",
+                    "primary": "#000000",
+                    "error-container": "#ffdad6",
+                    "secondary-fixed-dim": "#c7c6c6",
+                    "tertiary-fixed": "#e2e2e2",
+                    "error": "#ba1a1a",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#1a1c1c",
+                    "on-secondary-fixed-variant": "#464747",
+                    "surface-container-low": "#f3f3f4",
+                    "primary-container": "#1b1b1b",
+                    "surface-container-high": "#e8e8e8",
+                    "surface-variant": "#e2e2e2"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "64px",
+                    "stack-lg": "80px",
+                    "margin-mobile": "20px",
+                    "unit": "8px",
+                    "stack-md": "32px",
+                    "container-max": "1440px",
+                    "stack-sm": "16px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "headline-lg-mobile": ["Metropolis", "sans-serif"],
+                    "label-caps": ["Metropolis", "sans-serif"],
+                    "body-lg": ["Inter", "sans-serif"],
+                    "display-lg": ["Metropolis", "sans-serif"],
+                    "button": ["Metropolis", "sans-serif"],
+                    "body-md": ["Inter", "sans-serif"],
+                    "headline-md": ["Metropolis", "sans-serif"],
+                    "headline-lg": ["Metropolis", "sans-serif"]
+            },
+            "fontSize": {
+                    "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #f9f9f9; color: #1a1c1c; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24; }
+        .product-card:hover .product-overlay { opacity: 1; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body-md text-on-surface antialiased">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-margin-mobile h-16 w-full z-50 bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline docked full-width top-0 sticky">
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-inverse-primary hover:opacity-70 transition-opacity Active: scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+<h1 class="font-headline-md text-headline-md-mobile font-bold tracking-tighter text-primary dark:text-inverse-primary">URBAN WEAR</h1>
+<div class="flex items-center gap-4">
+<button class="text-primary dark:text-inverse-primary hover:opacity-70 transition-opacity Active: scale-95 duration-150">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+</div>
+</header>
+<main class="max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-stack-md">
+<!-- Header & Category Section -->
+<section class="mb-stack-md">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-caps text-label-caps text-secondary mb-2 block">COLLECTION 2024</span>
+<h2 class="font-headline-lg text-headline-lg-mobile text-on-surface">SHOP ALL PRODUCTS</h2>
+</div>
+<div class="flex gap-stack-sm overflow-x-auto no-scrollbar pb-2">
+<button class="font-label-caps text-label-caps border-b-2 border-primary pb-1 whitespace-nowrap">ALL</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-1 whitespace-nowrap">OUTERWEAR</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-1 whitespace-nowrap">ACCESSORIES</button>
+<button class="font-label-caps text-label-caps text-secondary hover:text-primary transition-colors pb-1 whitespace-nowrap">FOOTWEAR</button>
+</div>
+</div>
+</section>
+<!-- Controls: Filter & Sort -->
+<div class="flex justify-between items-center border-y border-outline-variant py-4 mb-stack-md">
+<button class="flex items-center gap-2 font-button text-button hover:opacity-70 transition-opacity" onclick="toggleFilter()">
+<span class="material-symbols-outlined text-sm">filter_list</span>
+                FILTER
+            </button>
+<div class="flex items-center gap-6">
+<span class="font-label-caps text-label-caps text-secondary hidden md:inline">124 ITEMS</span>
+<button class="flex items-center gap-2 font-button text-button hover:opacity-70 transition-opacity">
+                    SORT BY
+                    <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Product Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-gutter gap-y-stack-md">
+<!-- Product 1 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="A professional studio portrait of a model wearing a minimalist black oversized trench coat against a clean, light grey background. The lighting is soft and even, highlighting the architectural silhouette and high-quality fabric texture. The aesthetic is modern and fashion-forward, emphasizing urban minimalism and sophisticated monochromatic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgAqhZecPa6Q663EoBDK3rO_1UqAbnS5jh-7-AZLkMCkOLO1Krhi975KTmIQXVNhwibMrES_x6djzi7CHif5D2F3aIjpX0PVKYFrF5DrapwD4VrhsKc5qWSuKHUwdw1_WNhwBr6MnT-t-G53vKzuFEpbr7MKVNVKi9Lk63n7Or3E3PIkPPUm0FA2nVTuzirbfem171doE7z6vNhCYCxNXQbupsGb3ifdsLOb8bdX7PdS-Be_XyVWKkjqPhhOy0qWOlNMemlrdiVcI"/>
+<div class="absolute bottom-4 left-4 bg-surface-container-lowest px-2 py-1">
+<span class="font-label-caps text-[10px] tracking-widest text-primary">NEW ARRIVAL</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">ARCHITECTURAL TRENCH</h3>
+<p class="font-body-md text-secondary">$245.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-primary border border-outline-variant"></span>
+<span class="w-3 h-3 rounded-full bg-[#3D3D3D] border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="A high-end editorial product shot of a leather biker jacket in deep charcoal, presented in a minimalist studio setting with high-contrast shadows. The lighting emphasizes the premium grain of the leather and the silver metallic hardware. The overall atmosphere is edgy yet refined, adhering to a strict urban minimalist palette of blacks and deep greys." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDW36PW1h_3Y7RVZkOBSz15c4cL9RHAT6MEQkRGFBBFnC7ajxmNpPUiTnAsqYsKSNp19_5ADKISv7dWOuV4FeMDPwTc_vzysdtL6TFFZAChAP6OaT_2a_KUalGvmNOg3dRpILip9ccAc01oHTFfFSYwZUtWMT3v3et_ZD9qHhAaLRZBQFodXC2s2_jBvfSvALAgMEDSHSvHv2BfaOlYiPCCTP3F-2ZNIFHAEosBZ4DpG3MwJ2IctqaP4B1KHNy17KGM1BPcaRFFvhU"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">MOTO LEATHER SERIES</h3>
+<p class="font-body-md text-secondary">$380.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-black border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="A clean, minimalist fashion photograph of an oversized white poplin shirt with sharp structural seams. The garment is styled on a model in a bright, high-key gallery environment with ample natural light. The visual style is crisp and airy, focusing on the geometric purity of the design within a monochromatic urban fashion context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQljvL7-4IZXvrdujDAUhnPEcoHcfOkBcg55GWPjMT-wLWXhOlj1h7vAM65B6fkoVbmy-fNEEekloSKFlXBk5TeTgX0UBKClbYoGPEwP-1p_SKanYvK2Y4GHMR5SWldN8bdpvd1Qav6yomhSnL4UHrQx8F3eqwe0rQpxIMt57dJgO9wapwjY_VjExTMojkmsEeFrRULWYaKXFL4Bi0T1UIXF1zrurPRSXcZgpsSP4hN8O0y9WEDpMacI_adi4HSdZ_fV5w1LCduJo"/>
+<div class="absolute top-4 right-4 text-error">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">STRUCTURED POPLIN</h3>
+<p class="font-body-md text-secondary">$120.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-white border border-outline-variant"></span>
+<span class="w-3 h-3 rounded-full bg-surface-dim border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="High-fashion photography of a model wearing tailored charcoal wool trousers with a relaxed urban fit. The setting is an industrial architectural space with raw concrete textures and dramatic morning light. The mood is sophisticated and moody, showcasing the interplay of fabric drape and architectural background in a minimal aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZtqAImoAQx3f4P3YKd1_2_NqcMIeEbLp_qlGfn7LVluJWWQc6C-KZ0XI79lMb_dKD-vys0lJ0rrIlvkLFgS631R9kVI5ILYMSAfUg7X4Kk39aFB2Z9aBwyOqdaZRuS3lRt_7JAbKMZHXcSaF8qK-bLtZY5cGyUgtbtNoftgvGksULlAPUDrgQeSwNRieQAAJ_eTrHv83iXgmqAqASCR3t4ahrdRTYbLcMpfpc640lhdgAhqbL2oth2dADuD6uYn0uUSWy_tFwWyU"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">RELAXED WOOL TROUSER</h3>
+<p class="font-body-md text-secondary">$190.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-[#2A2A2A] border border-outline-variant"></span>
+<span class="w-3 h-3 rounded-full bg-[#525252] border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 5 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="A minimalist studio shot of a heavy-knit white cashmere sweater with a mock neck. The lighting is soft, diffuse, and bright, creating a clean light-mode atmosphere that highlights the premium soft texture of the knit. The composition is centered and balanced, reflecting a high-end editorial digital lookbook aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6nENa4dHgJYxOvkV9F-lDIeOcOc_wwggJ_79wJnczeYqu3X-Ng1zOugUdb-BvaJKqbbXndEfMvjk63elDD9hMUdbbfRKKtNl3RX1kEBRnsPExaXpaASUMWlUEHau58fUGAY3Ii-rCT5aArgBmqH9L8Ng0ORXdSiRA8uSsRKGBbUOGPa0VDsMCIDQ0e9aFaWLRDdJmMOq7FQkhEfRH_pufnT2_xs0FWw7VOanofdO5-hiU6DyXqgGkjiUbcYaL_F9Y2_GBiaw82QU"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">MOCK NECK CASHMERE</h3>
+<p class="font-body-md text-secondary">$310.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-white border border-outline-variant"></span>
+<span class="w-3 h-3 rounded-full bg-[#E5E5E5] border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 6 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="Minimalist fashion portrait of a model in a sleek, black technical bomber jacket with matte finishes. The lighting is dramatic, high-contrast, and focused, creating a sense of urban mystery and sharp exclusivity. The background is a dark, textured wall, maintaining the monochromatic and high-end street style theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJ-hzul0U57UJ0alo8D1Zp5tMF0Gb95km8d9U3rbRTZMx8K7_jsyqohTe5j0JOMGkzfpKDbKzCa8zYJaKDT3f07R4zAMrPwcnkh7DGwi5XAHPgAWPKcgpCeyDvH8pdrpk3yfxRzcm1ya2d7CQ9_GPbbtABS7fQIZ6tE5ax0rwAlXVCPpznH6OCtr-vFOPCwZnlk81K-dTtHvwY-z8BmpidEklvvhvCJRv1KAhfXkaphXxXMSXyrQgOos85eYKqnr1GdxKEceg94F8"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">TECHNICAL BOMBER</h3>
+<p class="font-body-md text-secondary">$265.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-black border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 7 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="Detailed studio photography of minimalist white leather sneakers with clean lines and no visible branding. The shoes are placed on a reflective white surface under bright, clinical lighting. The shot captures the architectural silhouette and pristine craftsmanship, embodying a modern, sophisticated urban footwear aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDR6MR8qYWd8A_PAX-NZl5K9eK_wzaeRVsBN7CZ4ipG0zu8iHkJLiBj_horoLCUfkOkCxUjPFVpKp_jxztWTx1h6DmV803wwXaS1QsDVovHbSGdFB_L9PeRKnqN0NGi5DruoFisPBk3LwV6RU03t_As2yu9PQzmQCf_B42GTrnnlrBA6DWyk7mc8dG6J1lj5AzEmI33gGOeP9Js4ElYu1Ny6EMg9RpiPEuMVzL-LRWv8PClm5t4W4gzSJ-kl1nJSRgYIqiegNswS6U"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">ESSENTIAL SNEAKER</h3>
+<p class="font-body-md text-secondary">$210.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-white border border-outline-variant"></span>
+<span class="w-3 h-3 rounded-full bg-black border border-outline-variant"></span>
+</div>
+</div>
+</div>
+<!-- Product 8 -->
+<div class="group cursor-pointer">
+<div class="relative aspect-[3/4] mb-stack-sm overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700 ease-in-out scale-100 group-hover:scale-105" data-alt="Editorial fashion photography of a tailored grey vest worn over a crisp white shirt, styled with a minimalist urban edge. The scene is set in an airy, high-ceilinged loft with vast windows and soft natural light. The aesthetic is clean and professional, using a neutral palette to communicate timeless modernity and curated exclusivity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuF2GEBMlDaHx6czhlUMq2tcG9QZlSkLPbv4Ed3XG0IFJCyGjyNYthu8rFG1LHi7LUmxOTVsQbaQWEULZoBnV1K6GLB6HzNUst3cXu1TFYuOdF2_8g8ENR2MEpmyHe9i6P8iCwY_G9jy0k6RWjZ0zaGTC4q9i7fFC7-4rD3nlVdTCRfWN1t65aOiOjDowROvEFYFpE_L2D4jpwUN3oycOnv90lWxh0f4wHMXGO57TL808KbS6iVuqkeSrSMRyVH5Fv2Esu4jtwKQ4"/>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<h3 class="font-label-caps text-label-caps mb-1">TAILORED WAISTCOAT</h3>
+<p class="font-body-md text-secondary">$145.00</p>
+</div>
+<div class="flex gap-1 mt-1">
+<span class="w-3 h-3 rounded-full bg-[#A8A8A8] border border-outline-variant"></span>
+<span class="w-3 h-3 rounded-full bg-black border border-outline-variant"></span>
+</div>
+</div>
+</div>
+</div>
+<!-- Load More -->
+<div class="flex justify-center mt-stack-lg pb-24">
+<button class="font-button text-button border border-primary px-12 py-4 hover:bg-primary hover:text-on-primary transition-all duration-300">
+                LOAD MORE
+            </button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-surface dark:bg-inverse-surface px-4 pb-safe h-16 border-t border-outline-variant dark:border-outline md:hidden">
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim pt-2 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-caps text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary dark:text-inverse-primary font-bold border-t-2 border-primary pt-2" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-label-caps text-[10px] mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim pt-2 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="article">article</span>
+<span class="font-label-caps text-[10px] mt-1">Blog</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim pt-2 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-caps text-[10px] mt-1">Profile</span>
+</a>
+</nav>
+<!-- Side Filter (Hidden by default) -->
+<div class="fixed inset-0 bg-black/40 backdrop-blur-sm z-[100] translate-x-full transition-transform duration-500 ease-in-out" id="filterMenu">
+<div class="absolute right-0 top-0 h-full w-full max-w-sm bg-surface p-margin-mobile flex flex-col">
+<div class="flex justify-between items-center mb-stack-md">
+<h2 class="font-headline-md">FILTERS</h2>
+<button class="material-symbols-outlined" onclick="toggleFilter()">close</button>
+</div>
+<div class="space-y-stack-md overflow-y-auto flex-1 no-scrollbar">
+<div>
+<h3 class="font-label-caps text-label-caps mb-4 border-b border-outline-variant pb-2">SIZE</h3>
+<div class="grid grid-cols-4 gap-2">
+<button class="border border-outline py-2 font-label-caps text-xs hover:bg-primary hover:text-white transition-all">XS</button>
+<button class="border border-primary bg-primary text-white py-2 font-label-caps text-xs">S</button>
+<button class="border border-outline py-2 font-label-caps text-xs hover:bg-primary hover:text-white transition-all">M</button>
+<button class="border border-outline py-2 font-label-caps text-xs hover:bg-primary hover:text-white transition-all">L</button>
+<button class="border border-outline py-2 font-label-caps text-xs hover:bg-primary hover:text-white transition-all">XL</button>
+</div>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps mb-4 border-b border-outline-variant pb-2">COLOR</h3>
+<div class="flex flex-wrap gap-4">
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-black border border-outline-variant"></span>
+<span class="font-body-md text-sm">BLACK</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-white border border-outline-variant"></span>
+<span class="font-body-md text-sm">WHITE</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-6 h-6 rounded-full bg-[#525252] border border-outline-variant"></span>
+<span class="font-body-md text-sm">CHARCOAL</span>
+</div>
+</div>
+</div>
+<div>
+<h3 class="font-label-caps text-label-caps mb-4 border-b border-outline-variant pb-2">PRICE RANGE</h3>
+<div class="space-y-2">
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="w-5 h-5 border-2 border-primary text-primary focus:ring-0 rounded-none checked:bg-black" type="checkbox"/>
+<span class="font-body-md text-sm">$0 — $100</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input checked="" class="w-5 h-5 border-2 border-primary text-primary focus:ring-0 rounded-none checked:bg-black" type="checkbox"/>
+<span class="font-body-md text-sm">$100 — $250</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer">
+<input class="w-5 h-5 border-2 border-primary text-primary focus:ring-0 rounded-none checked:bg-black" type="checkbox"/>
+<span class="font-body-md text-sm">$250+</span>
+</label>
+</div>
+</div>
+</div>
+<div class="pt-stack-md mt-auto border-t border-outline-variant grid grid-cols-2 gap-4">
+<button class="font-button py-4 border border-outline text-secondary hover:bg-surface-container transition-colors">CLEAR ALL</button>
+<button class="font-button py-4 bg-primary text-on-primary hover:opacity-90 transition-opacity" onclick="toggleFilter()">APPLY</button>
+</div>
+</div>
+</div>
+<script>
+        function toggleFilter() {
+            const menu = document.getElementById('filterMenu');
+            if (menu.classList.contains('translate-x-full')) {
+                menu.classList.remove('translate-x-full');
+                menu.classList.add('translate-x-0');
+                document.body.style.overflow = 'hidden';
+            } else {
+                menu.classList.remove('translate-x-0');
+                menu.classList.add('translate-x-full');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Lightweight atmospheric effect: Parallax on scroll for images
+        window.addEventListener('scroll', () => {
+            const images = document.querySelectorAll('img');
+            const scroll = window.pageYOffset;
+            images.forEach(img => {
+                const speed = 0.05;
+                const rect = img.getBoundingClientRect();
+                if (rect.top < window.innerHeight && rect.bottom > 0) {
+                    img.style.transform = `scale(1.05) translateY(${(rect.top - window.innerHeight/2) * speed}px)`;
+                }
+            });
+        });
+    </script>
+</body></html>

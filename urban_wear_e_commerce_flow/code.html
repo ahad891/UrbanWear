@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>URBAN WEAR | Wear Your Style</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @font-face {
+            font-family: 'metropolis';
+            src: url('https://fonts.cdnfonts.com/css/metropolis') format('woff2');
+        }
+        @font-face {
+            font-family: 'inter';
+            src: url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+        }
+        
+        body {
+            font-family: 'inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            background-color: #f9f9f9;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Hover expansion for tertiary buttons */
+        .underline-expand::after {
+            content: '';
+            display: block;
+            width: 0;
+            height: 1px;
+            background: #000;
+            transition: width .3s;
+        }
+        .underline-expand:hover::after {
+            width: 100%;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container-lowest": "#ffffff",
+                      "inverse-surface": "#2f3131",
+                      "primary-fixed-dim": "#c6c6c6",
+                      "surface-dim": "#dadada",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "on-secondary-fixed": "#1b1c1c",
+                      "outline-variant": "#cfc4c5",
+                      "tertiary": "#000000",
+                      "secondary-fixed": "#e4e2e2",
+                      "on-primary": "#ffffff",
+                      "on-background": "#1a1c1c",
+                      "on-secondary": "#ffffff",
+                      "surface-tint": "#5e5e5e",
+                      "secondary": "#5e5e5e",
+                      "background": "#f9f9f9",
+                      "surface-bright": "#f9f9f9",
+                      "surface-container-highest": "#e2e2e2",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "on-secondary-container": "#626263",
+                      "surface-container": "#eeeeee",
+                      "on-primary-container": "#848484",
+                      "inverse-primary": "#c6c6c6",
+                      "on-primary-fixed": "#1b1b1b",
+                      "on-tertiary-container": "#838484",
+                      "primary-fixed": "#e2e2e2",
+                      "on-surface-variant": "#4c4546",
+                      "on-primary-fixed-variant": "#474747",
+                      "surface": "#f9f9f9",
+                      "on-error": "#ffffff",
+                      "outline": "#7e7576",
+                      "on-surface": "#1a1c1c",
+                      "on-error-container": "#93000a",
+                      "secondary-container": "#e1dfdf",
+                      "inverse-on-surface": "#f0f1f1",
+                      "primary": "#000000",
+                      "error-container": "#ffdad6",
+                      "secondary-fixed-dim": "#c7c6c6",
+                      "tertiary-fixed": "#e2e2e2",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "tertiary-container": "#1a1c1c",
+                      "on-secondary-fixed-variant": "#464747",
+                      "surface-container-low": "#f3f3f4",
+                      "primary-container": "#1b1b1b",
+                      "surface-container-high": "#e8e8e8",
+                      "surface-variant": "#e2e2e2"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "stack-lg": "80px",
+                      "margin-mobile": "20px",
+                      "unit": "8px",
+                      "stack-md": "32px",
+                      "container-max": "1440px",
+                      "stack-sm": "16px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "headline-lg-mobile": ["metropolis"],
+                      "label-caps": ["metropolis"],
+                      "body-lg": ["inter"],
+                      "display-lg": ["metropolis"],
+                      "button": ["metropolis"],
+                      "body-md": ["inter"],
+                      "headline-md": ["metropolis"],
+                      "headline-lg": ["metropolis"]
+              },
+              "fontSize": {
+                      "headline-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "display-lg": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "button": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- Header / TopAppBar -->
+<header class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 w-full z-50 bg-surface border-b border-outline-variant sticky top-0">
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary" data-icon="search">search</span>
+</button>
+<h1 class="font-headline-md text-headline-md-mobile md:text-headline-md font-bold tracking-tighter text-primary">URBAN WEAR</h1>
+<div class="flex items-center gap-4">
+<button class="hidden md:block hover:opacity-70 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined text-primary" data-icon="person">person</span>
+</button>
+<button class="hover:opacity-70 transition-opacity active:scale-95 duration-150 relative">
+<span class="material-symbols-outlined text-primary" data-icon="shopping_bag">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+</button>
+</div>
+</header>
+<main class="pb-32 md:pb-0">
+<!-- Hero Section -->
+<section class="relative w-full h-[85vh] overflow-hidden bg-surface-container">
+<img alt="Urban Wear Branding" class="w-full h-full object-cover grayscale brightness-75 transition-transform duration-1000 hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwEU83OazH4Gzde_VjdT0XjrcbZHY4dd6Fw_-_llCWhQsCWZtwFIkVtIlElVNG3bSqexb3bMDVRGGoP4oZfAfXd3HA_F9H0yU-Xq1P77NAlGuFv_W5-pwlzc8ct036Nm2V09wxu3-1Hj1zv4THDcF2iCvDZ0VeB_zWT3O5GuMLa2DQLztNP_uBM0PgE7I66oDr1FiHJVzC12pQWEK9EFsqNihf3OZH0qS0diC39cDagehSgoJ8wvwrHfTncKquertbr6I72TaiPEM"/>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center px-margin-mobile">
+<p class="font-label-caps text-label-caps text-white mb-4 tracking-[0.3em]">EST. MMXXIV</p>
+<h2 class="font-display-lg text-[48px] md:text-display-lg text-white mb-8 max-w-2xl leading-tight">THE CONCRETE EDIT</h2>
+<div class="flex flex-col md:flex-row gap-4">
+<button class="bg-primary text-on-primary font-button text-button px-10 py-4 active:scale-95 transition-all">
+                        SHOP NEW ARRIVALS
+                    </button>
+<button class="bg-transparent border border-white text-white font-button text-button px-10 py-4 hover:bg-white hover:text-primary transition-all">
+                        VIEW LOOKBOOK
+                    </button>
+</div>
+</div>
+</section>
+<!-- Categories Bento-ish Grid -->
+<section class="mt-stack-lg px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-8">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">COLLECTIONS</h3>
+<button class="font-label-caps text-label-caps underline-expand mt-2 md:mt-0">EXPLORE ALL</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<!-- Large Featured Category (Tees) -->
+<div class="md:col-span-8 group relative overflow-hidden bg-secondary-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" data-alt="A fashion-forward model posing in a minimalist oversized black tee against a brutalist architecture background. The aesthetic is high-contrast black and white, featuring hard shadows and clean lines. The lighting is bright and editorial, emphasizing the texture of the fabric and the starkness of the concrete surroundings." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPYW2q_jp0EHSk-hxc2DId0muTDnjSDS4n43Ps6GLTqkivROFElXDwEegL2Egovqj0Pq89v7_SxvCS1VE-XxnwMFZEPZjhOd-nULLC9Bc7EATzw8UsobNoR0BNgUHvB4vQ93c34UioBsnDgj72cAEtMrNTpQt6ime9TnslCm4MF5E2ljhMdK2UE80QeY9Io7FjM9uk1IogyczTvHluUQP5RKrMGHGaNDDHVjfBa4CpVYougcsoe_zzI_twUCAamFXUTcgE606RW0w"/>
+<div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors flex flex-col justify-end p-8">
+<span class="text-white font-label-caps text-label-caps mb-2">ESSENTIALS</span>
+<h4 class="text-white font-headline-md text-headline-md-mobile">SIGNATURE TEES</h4>
+<button class="mt-4 w-fit border-b border-white text-white font-label-caps text-label-caps pb-1 opacity-0 group-hover:opacity-100 transition-opacity">SHOP TEES</button>
+</div>
+</div>
+<!-- Stacked Side Categories -->
+<div class="md:col-span-4 grid grid-rows-2 gap-6">
+<div class="group relative overflow-hidden bg-secondary-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" data-alt="Close-up of a high-quality grey hoodie with premium stitching details, presented in a minimalist studio setting. The lighting is soft but high-key, highlighting the heavy-weight cotton texture. The overall style is monochromatic, sophisticated, and clean, fitting a high-end streetwear brand's lookbook." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJVdT2EHOQN6c21JLKfPUCS-t9GRkNWvoNRCHLBNVwX-PdkXZ24X2aPfmRMpB6LYx0tvHyz0dnRJzWIv11hZlHN_5FaFXKAp5xRCPW2e0KwIMAq6Jv5GKVgjm928LyX29ZIWxd5AqOQr-vnck-cQ81clVPvaufWVUhXV3Gfy4scaF2JP0yAZfoH5Yr6mXtu92LzVTusd_2fZ2cYIKcQM0zhH7zY_8bWGxzYob0FDjCpLWsRfrbG5j3KgMJnGjm47LPn_nW87Jdm40"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors flex flex-col justify-end p-6">
+<h4 class="text-white font-headline-md text-headline-md-mobile">HOODIES</h4>
+</div>
+</div>
+<div class="group relative overflow-hidden bg-secondary-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" data-alt="A model in a sharp, structural black technical outerwear jacket, standing in a minimalist white-walled alleyway. The image captures a high-end streetwear aesthetic with sharp edges and architectural framing. The lighting is direct, creating bold black and white contrasts that define the garment's silhouette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGguTH2wunZHWxC5XdXu6G77_bYdmLF0cLdDK09uMicUspQisZcPcVktAA2wW0C-GaQfkvkaLBMf_I4TNndK8l2jxXBX079eCJjni7_GMBXQCOB0yCkEkoMf-MdqJ48shG0PNup-iPtNXRNtbVnRB6rZxzs88RwYfECu7Am8Sn-W3E2B37naTGTG6p3q6I-0U0qg1C4J1V08KfNAjYvZQohtYpbVPxJKmTVKgHjz6NZj44dB3b5AtRo2UeuiK4VH6LFuXy8WRAUZ8"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors flex flex-col justify-end p-6">
+<h4 class="text-white font-headline-md text-headline-md-mobile">OUTERWEAR</h4>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Trending Products Horizontal Scroll -->
+<section class="mt-stack-lg py-stack-md bg-surface-container-low overflow-hidden">
+<div class="px-margin-mobile md:px-margin-desktop mb-8">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">TRENDING NOW</h3>
+</div>
+<div class="flex overflow-x-auto no-scrollbar gap-gutter px-margin-mobile md:px-margin-desktop pb-8">
+<!-- Product Card 1 -->
+<div class="min-w-[280px] md:min-w-[340px] group cursor-pointer">
+<div class="aspect-[3/4] mb-4 overflow-hidden bg-white border border-outline-variant group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover grayscale mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="Minimalist product shot of a black boxy-fit heavy cotton t-shirt on a clean white background. The studio lighting is bright and neutral, emphasizing the clean lines and premium fabric quality of the garment. The style is ultra-minimalist and modern, focusing purely on the garment's form." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxkMkwlMGVvOCunHRC0MX0HWSmQswwjjJceYYS9JNIHZxnEMs-Tyi58uBr7z0Y7pezx0RpfL0QT8eXDwcqqKKi9uhYo47Efso7sYuC2X_Vv6SSKJchol5FmhfUV64NQ7tX0bcsQ3BXJ_hN9bsM8Xhy8_tCqeAkeYjD7aqaTFJScv1FmCDWNbXAiB4XrJR5xGYXaJ1S44FLNhb6yi9mkB-AnUsvy9nzLMPOvH9MJ_O9Z2DVh3E4n6SOMFx8PENMtyQi1jId1akPx80"/>
+</div>
+<h5 class="font-body-lg text-body-lg text-primary">Heavyweight Boxy Tee</h5>
+<p class="font-body-md text-body-md text-secondary mt-1">$45.00</p>
+</div>
+<!-- Product Card 2 -->
+<div class="min-w-[280px] md:min-w-[340px] group cursor-pointer">
+<div class="aspect-[3/4] mb-4 overflow-hidden bg-white border border-outline-variant group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover grayscale mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A minimal editorial photograph of a pair of oversized black sweatpants draped over a geometric pedestal in a bright white room. The lighting is high-key and crisp, casting soft grey shadows. The aesthetic is curated and architectural, consistent with a high-end fashion catalog." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0L0-Q2NbKy0QTazfhO8JSDzD1Mevm4Vu1nWsVt-2Uo6lKdO7Ym5eQZ01PUb4cVvQI0Qyz-bu_7vUZ-Pg8dXDgBX4fPduXwxjbBP7wAljClsixABwyoCLYl8Ul1ISp3vEcao1jA9nhFP3_N9G0KE3Qch0oT7r_5wK1jaUtUw34HjwF53hYMN9q7I639umR9Va-TdBq2ldRD9w0R9uFlyQZw7UV3a_Zd3MnBi7ksVXFAbSIKtRGBjzTyPDQIt8vvUuYePqXqnMn2Tc"/>
+</div>
+<h5 class="font-body-lg text-body-lg text-primary">Relaxed Cargo Pant</h5>
+<p class="font-body-md text-body-md text-secondary mt-1">$110.00</p>
+</div>
+<!-- Product Card 3 -->
+<div class="min-w-[280px] md:min-w-[340px] group cursor-pointer">
+<div class="aspect-[3/4] mb-4 overflow-hidden bg-white border border-outline-variant group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover grayscale mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="An artistic high-contrast shot of a black technical hoodie featuring intricate seam details. The hoodie is shown in a minimalist grey concrete setting under sharp directional light. The aesthetic is monochromatic and futuristic, focusing on textile innovation and clean design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7eZeHBxmLPBqWKNmPjRhvSHO-s1mjCTWOpAvY9Yy5ryIEZMEM-evC11JaiYjg4AOTbN6Apjdw9goV9_IFBt92WrptyoXoXrRdqKzBvRBqc3-VEP0IpeNMJKqUCE8DRj-HsmYUoT1YiVjrjkvpJbHaScS_TtWZ6I0MDALjf63a_K8GolgMVezAlwjuQZ6RcFmo7gcRa-Sl2pWwU09xRcMEAGu522T_5rK1GjbMNqb25jpdSDP4-5XhT6c8RKrWBndrUluQB32i2PI"/>
+</div>
+<h5 class="font-body-lg text-body-lg text-primary">Utility Tech Hoodie</h5>
+<p class="font-body-md text-body-md text-secondary mt-1">$95.00</p>
+</div>
+<!-- Product Card 4 -->
+<div class="min-w-[280px] md:min-w-[340px] group cursor-pointer">
+<div class="aspect-[3/4] mb-4 overflow-hidden bg-white border border-outline-variant group-hover:border-primary transition-colors">
+<img class="w-full h-full object-cover grayscale mix-blend-multiply group-hover:scale-105 transition-transform duration-500" data-alt="A studio portrait of a model wearing a structural white windbreaker jacket with black accents. The background is a clean matte white, creating a high-contrast minimalist look. The lighting is bright and flat, characteristic of contemporary high-fashion photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgM8RA9eSodiQdbBiRnc2w7MxrjUZedB2cw26QXj6MzxXOZ4hx0VlwTx6rKr89Kp3F5RVVN7895PtjM3w_05ifdsObOm2VasNAour9ZZ7_fkQcS51GZzMaJpgUQ-yW45E-PyhfhZ-IZ9cfU5akYsOxtIehFMO2p5y81RR_D9eghVjMVfFH2JnQ94Rv6aiVbE218Wdwa635AHznOM0JQXAdsIkaFRq8PQm1-3mKXJr8VbSF-YAJxsdEpE0h-DhYFDGuCxHi8Xo-0S8"/>
+</div>
+<h5 class="font-body-lg text-body-lg text-primary">Arctic Shell Jacket</h5>
+<p class="font-body-md text-body-md text-secondary mt-1">$185.00</p>
+</div>
+</div>
+</section>
+<!-- Brand Story Snippet -->
+<section class="mt-stack-lg px-margin-mobile md:px-margin-desktop mb-stack-lg">
+<div class="border-t border-outline-variant pt-12 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-6">CURATED FOR THE URBAN LANDSCAPE.</h2>
+<p class="font-body-lg text-body-lg text-secondary max-w-lg mb-8 leading-relaxed">
+                        Urban Wear is more than a label; it's a commitment to the architectural integrity of streetwear. We believe in the power of a perfect silhouette, the longevity of premium fibers, and the elegance of a monochromatic palette.
+                    </p>
+<button class="font-label-caps text-label-caps underline-expand uppercase">Learn our story</button>
+</div>
+<div class="relative group">
+<div class="aspect-video bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover grayscale opacity-80 group-hover:opacity-100 transition-opacity duration-700" data-alt="A cinematic black and white aerial shot of a minimalist urban intersection. The geometric patterns of the city streets are emphasized by the stark shadows and bright highlights. The tone is sophisticated, modern, and calm, reflecting the brand's 'Urban Minimalist' aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhoedD0uF_xNEYAe3r5fFtcrMCSEN7AWyiU-JuHifYMsGYTKXhUqIep8TwrHRUdiRDwQ9m7uhp8U_rmnMZfEguh0LYfzI7qfozAU1UvueA52zjiDN3FrfGoqX0B29FyZK4ziMUKQPPueJFTGW9z42qjYvj0rShCdZA94InqNCU0T8_aY6yDinMpuYwNJ3Y9iXY0vQb8Cn_qRM7knTZZyPA1pruTEQOAKH8GIObcLB_rkGLhUPr_L871yC2ABksBn7qu00-Tr0jY5Y"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-primary text-white p-8 hidden md:block">
+<p class="font-headline-md text-headline-md">EST. 2024</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="bg-primary text-on-primary py-24 px-margin-mobile text-center">
+<h3 class="font-headline-lg text-headline-lg-mobile md:text-headline-lg mb-4">JOIN THE INNER CIRCLE</h3>
+<p class="font-body-md text-body-md text-primary-fixed-dim mb-10">Get early access to drops and exclusive editorial content.</p>
+<form class="flex flex-col md:flex-row gap-0 max-w-xl mx-auto border-b border-outline">
+<input class="bg-transparent border-none text-white font-label-caps text-label-caps py-4 px-0 w-full focus:ring-0 placeholder:text-outline" placeholder="YOUR EMAIL ADDRESS" type="email"/>
+<button class="font-button text-button py-4 px-8 md:px-4 hover:opacity-70 transition-opacity" type="submit">SUBSCRIBE</button>
+</form>
+</section>
+</main>
+<!-- Footer for Desktop -->
+<footer class="hidden md:block border-t border-outline-variant pt-20 pb-10 px-margin-desktop bg-surface">
+<div class="grid grid-cols-4 gap-12 mb-20">
+<div>
+<h4 class="font-label-caps text-label-caps mb-6">SHOP</h4>
+<ul class="space-y-4 font-body-md text-secondary">
+<li class="hover:text-primary cursor-pointer">New Arrivals</li>
+<li class="hover:text-primary cursor-pointer">Best Sellers</li>
+<li class="hover:text-primary cursor-pointer">Outerwear</li>
+<li class="hover:text-primary cursor-pointer">Accessories</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps mb-6">INFO</h4>
+<ul class="space-y-4 font-body-md text-secondary">
+<li class="hover:text-primary cursor-pointer">Sizing Guide</li>
+<li class="hover:text-primary cursor-pointer">Shipping &amp; Returns</li>
+<li class="hover:text-primary cursor-pointer">Sustainability</li>
+<li class="hover:text-primary cursor-pointer">Privacy Policy</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-caps text-label-caps mb-6">SOCIAL</h4>
+<ul class="space-y-4 font-body-md text-secondary">
+<li class="hover:text-primary cursor-pointer">Instagram</li>
+<li class="hover:text-primary cursor-pointer">TikTok</li>
+<li class="hover:text-primary cursor-pointer">Pinterest</li>
+</ul>
+</div>
+<div class="text-right">
+<h2 class="font-headline-md text-primary font-bold tracking-tighter mb-4">URBAN WEAR</h2>
+<p class="text-secondary font-body-md">WEAR YOUR STYLE</p>
+</div>
+</div>
+<div class="text-center text-[10px] font-label-caps text-outline tracking-widest uppercase">
+            © 2024 URBAN WEAR. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center bg-surface px-4 pb-safe h-16 md:hidden border-t border-outline-variant">
+<!-- Home Active -->
+<a class="flex flex-col items-center justify-center text-primary font-bold border-t-2 border-primary pt-2 h-full px-4 transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="font-label-caps text-[10px] mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary pt-2 h-full px-4 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span class="font-label-caps text-[10px] mt-1">Shop</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary pt-2 h-full px-4 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="article">article</span>
+<span class="font-label-caps text-[10px] mt-1">Blog</span>
+</a>
+<a class="flex flex-col items-center justify-center text-secondary pt-2 h-full px-4 hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="font-label-caps text-[10px] mt-1">Profile</span>
+</a>
+</nav>
+<script>
+        // Micro-interaction for smooth scrolling product carousel
+        const scrollContainer = document.querySelector('.no-scrollbar');
+        let isDown = false;
+        let startX;
+        let scrollLeft;
+
+        scrollContainer.addEventListener('mousedown', (e) => {
+            isDown = true;
+            scrollContainer.classList.add('active');
+            startX = e.pageX - scrollContainer.offsetLeft;
+            scrollLeft = scrollContainer.scrollLeft;
+        });
+        scrollContainer.addEventListener('mouseleave', () => {
+            isDown = false;
+        });
+        scrollContainer.addEventListener('mouseup', () => {
+            isDown = false;
+        });
+        scrollContainer.addEventListener('mousemove', (e) => {
+            if (!isDown) return;
+            e.preventDefault();
+            const x = e.pageX - scrollContainer.offsetLeft;
+            const walk = (x - startX) * 2;
+            scrollContainer.scrollLeft = scrollLeft - walk;
+        });
+    </script>
+</body></html>
